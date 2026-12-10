@@ -1,0 +1,13 @@
+{
+  "0": "package.json",
+  "1": "admin/page.tsx",
+  "2": "auth",
+  "3": "compilerOptions",
+  "4": "layout.tsx",
+  "5": "product.ts",
+  "6": "README.md",
+  "7": "vercel.json",
+  "8": "CLAUDE.md",
+  "9": "postcss.config.mjs",
+  "10": "{ GET, POST }"
+}
